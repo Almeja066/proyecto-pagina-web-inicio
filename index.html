@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primer Proyecto PHP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>mi pagina web</h1>
+    <p>Esta es mi primera página web básica combinando HTML y PHP.</p>
+<p>Lorem Ipsum es simplemente texto de relleno de la industria de la impresión y la composición tipográfica. Ha sido el texto de relleno estándar de la industria desde 1966, cuando los diseñadores de Letraset y James Mosley, bibliotecario de la imprenta St Bride, tomaron una traducción de Cicerón de 1914 y la modificaron para crear el texto de relleno de las hojas de tipografía de Letraset. Ha sobrevivido no solo a muchas décadas, sino también al salto a la composición tipográfica electrónica, permaneciendo prácticamente inalterado. Se popularizó gracias a estas hojas y, más recientemente, con programas de autoedición que incluían versiones de Lorem Ipsum</p>
+   <img src="https://www.php.net/images/logos/php-logo.svg" alt="Logo de PHP" width="200">
+<?php
+        phpinfo();
+    ?>
+<!-- Lista de intereses o habilidades -->
+    <h3>Mis Intereses</h3>
+    <ul>
+        <li>Desarrollo Front-End</li>
+        <li>Diseño UX/UI</li>
+        <li>Fotografía</li>
+    </ul>
+
+    <!-- Formulario de contacto -->
+    <h3>Contacto</h3>
+    <form action="#" method="post">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="email">Correo Electrónico:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="mensaje">Mensaje:</label><br>
+        <textarea id="mensaje" name="mensaje" required></textarea><br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html> 
